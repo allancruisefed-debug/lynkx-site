@@ -1,0 +1,52 @@
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/YOUR-REPO-NAME       # ← change
+  branch: main
+  base_url: https://YOUR-OAUTH-WORKER.workers.dev  # ← change (see Worker below)
+  auth_endpoint: auth
+
+media_folder: "videos"
+public_folder: "/videos"
+
+collections:
+  - name: "videos"
+    label: "Video previews"
+    files:
+      - name: "video-manifest"
+        label: "Video manifest"
+        file: "content/videos.json"
+        fields:
+          - label: "Videos"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: ID, name: id, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: Category, name: category, widget: string, hint: "product | portfolio | editorial | business" }
+              - { label: Category label, name: catLabel, widget: string }
+              - { label: Launch price (USD), name: price, widget: number, required: false }
+              - { label: Badge, name: badge, widget: string, required: false }
+              - { label: Video src, name: src, widget: string }
+              - { label: Poster, name: poster, widget: image, required: false }
+              - { label: Mobile shots, name: mobileShots, widget: list, required: false, field: { label: Image, name: image, widget: image } }
+              - { label: Duration, name: duration, widget: string, required: false }
+              - { label: Description, name: description, widget: text }
+
+  - name: "clients"
+    label: "Clients & testimonials"
+    files:
+      - name: "client-list"
+        label: "Client list"
+        file: "content/clients.json"
+        fields:
+          - label: "Clients"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.name}}"
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Role, name: role, widget: string, required: false }
+              - { label: Site URL, name: url, widget: string, required: false }
+              - { label: Screenshot, name: screenshot, widget: image, required: false }
+              - { label: Testimonial, name: testimonial, widget: text, required: false }

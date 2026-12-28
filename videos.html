@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video previews — lynkx</title>
+<meta name="description" content="Watch every template scroll. Muted preview, three device frames, switch on the fly.">
+<meta name="theme-color" content="#e8e0cc">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%2314100c' rx='6'/><text x='16' y='22' font-family='Arial Black,sans-serif' font-size='16' font-weight='900' fill='%23e8e0cc' text-anchor='middle'>L</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="videos">
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div></div>
+<div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+<div class="mobile-bar">
+  <button class="mobile-bar__btn" id="menuBtn" aria-label="Open menu">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    Menu
+  </button>
+  <a class="mobile-bar__cta" href="pricing.html">Pricing · soon</a>
+</div>
+
+<main class="main">
+
+  <section class="page page--tight">
+    <div class="shell">
+
+      <div class="hero__top" style="margin-bottom:22px">
+        <span class="eyebrow" style="margin-bottom:0">Video previews</span>
+        <span class="mono" id="videoCountLabel">08 templates</span>
+      </div>
+
+      <h1 class="display d-xl" style="margin-bottom:20px">
+        <span class="line"><span>Watch it <em>scroll.</em></span></span>
+      </h1>
+
+      <p class="lede" style="margin-bottom:32px">
+        Click any card to open the full viewer. Videos play muted — toggle the sound, scrub the timeline, and switch between <strong>mobile</strong>, <strong>laptop</strong>, and <strong>desktop</strong> frames to see how each template responds.
+      </p>
+
+      <div class="filters" id="filterBar">
+        <span class="filters__label">Filter</span>
+        <button class="filter-btn is-active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="product">Product</button>
+        <button class="filter-btn" data-filter="portfolio">Portfolio</button>
+        <button class="filter-btn" data-filter="editorial">Editorial</button>
+        <button class="filter-btn" data-filter="business">Business</button>
+        <span class="filters__count" id="filterCount">08 templates</span>
+      </div>
+
+      <div class="vgrid" id="videoGrid"></div>
+    </div>
+  </section>
+
+</main>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/videos.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

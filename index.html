@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>lynkx — where links connect · website templates</title>
+<meta name="description" content="A small library of distinctive, hand-crafted website templates. Buy individual, in bundles, or get full access.">
+<meta name="theme-color" content="#e8e0cc">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%2314100c' rx='6'/><text x='16' y='22' font-family='Arial Black,sans-serif' font-size='16' font-weight='900' fill='%23e8e0cc' text-anchor='middle'>L</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="home">
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div></div>
+<div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+<div class="mobile-bar">
+  <button class="mobile-bar__btn" id="menuBtn" aria-label="Open menu">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    Menu
+  </button>
+  <a class="mobile-bar__cta" href="pricing.html">Pricing · soon</a>
+</div>
+
+<main class="main">
+
+  <section class="page">
+    <div class="shell">
+      <div class="hero">
+        <div class="hero__top">
+          <span class="hero__status"><span class="hero__dot" aria-hidden="true"></span>New: video previews · click any card</span>
+          <span class="mono">Vol. 01 · Est. 2024</span>
+        </div>
+
+        <h1 class="display d-xxl hero__title">
+          <span class="line"><span>Made by hand,</span></span>
+          <span class="line"><span>built to <em>connect.</em></span></span>
+        </h1>
+
+        <div class="hero__sub">
+          <p class="hero__lede">
+            lynkx is a small library of distinctive website templates. Every template now ships with a <strong>full scroll-through video</strong> — watch it on mobile, laptop, or desktop before you buy. No signup, no email gate.
+          </p>
+          <span class="hero__hand">preview it in<br>the viewer →</span>
+        </div>
+
+        <div class="hero__cta">
+          <a class="btn btn--solid" href="videos.html">Open video previews</a>
+          <a class="btn" href="pricing.html">See pricing (soon)</a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="hero__stat"><b id="statCount">08</b><span>Preview videos</span></div>
+          <div class="hero__stat"><b>3</b><span>Device modes</span></div>
+          <div class="hero__stat"><b>Soon</b><span>Pricing</span></div>
+          <div class="hero__stat"><b>∞</b><span>Updates free</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shell" style="padding-top:0">
+      <div class="sec-head">
+        <span class="sec-head__n">01 — Preview</span>
+        <span class="sec-head__t">Watch a template scroll</span>
+        <span class="sec-head__fill"></span>
+        <a class="link-arrow link-arrow--accent" href="videos.html">All previews →</a>
+      </div>
+
+      <div class="vgrid" id="homePreviewGrid"></div>
+    </div>
+
+    <div class="shell" style="padding-top:64px">
+      <div class="sec-head">
+        <span class="sec-head__n">02 — Process</span>
+        <span class="sec-head__t">How it works</span>
+        <span class="sec-head__fill"></span>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <span class="step__n">01 /</span>
+          <svg class="step__icon" viewBox="0 0 60 60"><circle class="draw" cx="26" cy="26" r="14"/><line class="draw" x1="36" y1="36" x2="50" y2="50"/></svg>
+          <h3 class="step__title">Preview the video</h3>
+          <p class="step__body">Every template comes with a full scroll-through video. Watch it muted, on the device frame that matches your target.</p>
+        </article>
+        <article class="step">
+          <span class="step__n">02 /</span>
+          <svg class="step__icon" viewBox="0 0 60 60"><path class="draw" d="M18 10h18l8 8v32H18z"/><path class="draw" d="M36 10v8h8"/><line class="draw" x1="26" y1="28" x2="42" y2="28"/><line class="draw" x1="26" y1="34" x2="42" y2="34"/><line class="draw" x1="26" y1="40" x2="36" y2="40"/></svg>
+          <h3 class="step__title">Buy single or bundled</h3>
+          <p class="step__body">Individual templates, bundles, and full access are all being finalised. Prices will be announced soon.</p>
+        </article>
+        <article class="step">
+          <span class="step__n">03 /</span>
+          <svg class="step__icon" viewBox="0 0 60 60"><path class="draw" d="M14 32l8 8 24-24"/><circle class="draw" cx="30" cy="30" r="24"/></svg>
+          <h3 class="step__title">Download &amp; deploy</h3>
+          <p class="step__body">Full HTML, stylesheet, and scripts. Drop into Netlify, Vercel, Cloudflare Pages, or your host.</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="shell" style="padding-top:64px">
+      <div class="cta">
+        <div class="cta__inner">
+          <span class="cta__eyebrow">— Start here</span>
+          <h2>The whole library, <em>soon.</em></h2>
+          <p class="cta__desc">Full access is being finalised. Join the notify list and you'll be first in when checkout opens.</p>
+        </div>
+        <div class="cta__actions">
+          <a class="btn btn--accent btn--lg" href="contact.html">Notify me</a>
+          <a class="btn" href="videos.html">Watch previews</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/videos.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

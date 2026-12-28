@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio — lynkx</title>
+<meta name="description" content="A small studio making distinctive website templates — hand-built, hand-tested, hand-documented.">
+<meta name="theme-color" content="#e8e0cc">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%2314100c' rx='6'/><text x='16' y='22' font-family='Arial Black,sans-serif' font-size='16' font-weight='900' fill='%23e8e0cc' text-anchor='middle'>L</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="about">
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div></div>
+<div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+<div class="mobile-bar">
+  <button class="mobile-bar__btn" id="menuBtn" aria-label="Open menu">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    Menu
+  </button>
+  <a class="mobile-bar__cta" href="pricing.html">Pricing · soon</a>
+</div>
+
+<main class="main">
+
+  <section class="page page--tight">
+    <div class="shell">
+
+      <div class="hero__top" style="margin-bottom:22px">
+        <span class="eyebrow" style="margin-bottom:0">The studio</span>
+        <span class="mono">Lisbon · Est. 2024</span>
+      </div>
+
+      <h1 class="display d-xl" style="margin-bottom:20px">
+        <span class="line"><span>A small studio, <em>on purpose.</em></span></span>
+      </h1>
+
+      <p class="lede" style="margin-bottom:44px">
+        We build distinctive, hand-crafted website templates — the kind of work that trades scale for specificity. Every template is designed, coded, and tested by the same two people. When we ship a preview video, it's because we recorded the actual scroll.
+      </p>
+
+      <div class="steps">
+        <article class="step">
+          <span class="step__n">— Design</span>
+          <h3 class="step__title">Editorial, not generic</h3>
+          <p class="step__body">Every layout starts with a composition problem. We solve it in type and space before we ever touch a colour.</p>
+        </article>
+        <article class="step">
+          <span class="step__n">— Build</span>
+          <h3 class="step__title">Hand-coded, no frameworks</h3>
+          <p class="step__body">HTML, CSS, and vanilla JS. Lenis and GSAP where motion earns its place. No bundler, no runtime.</p>
+        </article>
+        <article class="step">
+          <span class="step__n">— Document</span>
+          <h3 class="step__title">Ship a README, not a mystery</h3>
+          <p class="step__body">Every template ships with a plain-text guide to what's there, what to swap, and how to deploy.</p>
+        </article>
+      </div>
+
+      <div style="padding-top:64px">
+        <div class="sec-head">
+          <span class="sec-head__n">01 — Numbers</span>
+          <span class="sec-head__t">Where we are</span>
+          <span class="sec-head__fill"></span>
+        </div>
+        <div class="hero__stats" style="margin-top:0">
+          <div class="hero__stat"><b>08</b><span>Templates</span></div>
+          <div class="hero__stat"><b>2</b><span>People</span></div>
+          <div class="hero__stat"><b>Soon</b><span>Pricing</span></div>
+          <div class="hero__stat"><b>∞</b><span>Updates free</span></div>
+        </div>
+      </div>
+
+      <div style="padding-top:64px">
+        <div class="sec-head">
+          <span class="sec-head__n">02 — Get in touch</span>
+          <span class="sec-head__t">Talk to us</span>
+          <span class="sec-head__fill"></span>
+        </div>
+        <p class="lede" style="margin-bottom:20px">Questions, commissions, or just want to say hello?</p>
+        <a class="btn btn--solid" href="contact.html">Open contact form</a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/videos.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

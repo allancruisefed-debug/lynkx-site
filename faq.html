@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ — lynkx</title>
+<meta name="description" content="Frequently asked questions about lynkx templates, licences, and support.">
+<meta name="theme-color" content="#e8e0cc">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%2314100c' rx='6'/><text x='16' y='22' font-family='Arial Black,sans-serif' font-size='16' font-weight='900' fill='%23e8e0cc' text-anchor='middle'>L</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="faq">
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div></div>
+<div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+<div class="mobile-bar">
+  <button class="mobile-bar__btn" id="menuBtn" aria-label="Open menu">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    Menu
+  </button>
+  <a class="mobile-bar__cta" href="pricing.html">Pricing · soon</a>
+</div>
+
+<main class="main">
+
+  <section class="page page--tight">
+    <div class="shell">
+
+      <div class="hero__top" style="margin-bottom:22px">
+        <span class="eyebrow" style="margin-bottom:0">FAQ</span>
+        <span class="mono">Still stuck? Write to us.</span>
+      </div>
+
+      <h1 class="display d-xl" style="margin-bottom:20px">
+        <span class="line"><span>Answers to the <em>usual questions.</em></span></span>
+      </h1>
+
+      <p class="lede" style="margin-bottom:36px">
+        Everything we get asked about licences, downloads, deployment, and support. If you don't find what you need here, the contact form is one click away.
+      </p>
+
+      <div class="faq">
+        <details open>
+          <summary>What exactly do I get when I buy a template?<span class="faq__icon"></span></summary>
+          <div class="faq__a">
+            <p>A complete, self-contained HTML page plus a shared stylesheet and script. No build step — drop the folder onto any static host and it works. You also get a README with a list of placeholders to replace, a full preview video, and free lifetime updates on that template.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Do I need a framework or build tool?<span class="faq__icon"></span></summary>
+          <div class="faq__a">
+            <p>No. Everything is plain HTML, CSS, and vanilla JavaScript. Animations use Lenis and GSAP, both loaded from a public CDN. There is no npm, no bundler, and no runtime. Open the HTML file directly in a browser, or upload the folder to any host.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Can I use a template for client work?<span class="faq__icon"></span></summary>
+          <div class="faq__a">
+            <p>Yes. The single licence covers one end product — whether that's your own site or a client's. That means one deployed site per licence. For agencies building multiple sites from the same template, buy one licence per deployment or get <a href="pricing.html">full access</a>.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>What does full access actually include?<span class="faq__icon"></span></summary>
+          <div class="faq__a">
+            <p>Every current template, every future template, and every preview video — for a single one-time payment (price announced at launch). New templates are added each season and land in your download library automatically. Free lifetime updates on everything.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>How do I add my own preview video?<span class="faq__icon"></span></summary>
+          <div class="faq__a">
+            <p>If you've built a template yourself and want it to appear in your own copy of this site, drop your .mp4 into the <code>videos/</code> folder, then add a single object to the manifest in <code>assets/videos.js</code>. The card grid, panel chips, filters, and the modal all rebuild themselves automatically. Full instructions are in the comments at the top of that file.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>How do refunds work?<span class="faq__icon"></span></summary>
+          <div class="faq__a">
+            <p>Because templates are digital products delivered instantly, we don't offer refunds after download. If something isn't working the way it should, write to us and we'll fix it — that's a promise, not a policy.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Can I see a template in action before buying?<span class="faq__icon"></span></summary>
+          <div class="faq__a">
+            <p>Yes — that's what the preview videos are for. Open the <a href="videos.html">video previews page</a>, click any card, and watch the full scroll-through muted on mobile, laptop, or desktop frames.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Do you offer custom work?<span class="faq__icon"></span></summary>
+          <div class="faq__a">
+            <p>Occasionally. Send a short brief through the <a href="contact.html">contact form</a> and we'll tell you honestly whether it's a fit.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>What payment methods do you accept?<span class="faq__icon"></span></summary>
+          <div class="faq__a">
+            <p>Checkout will be handled by Gumroad when the store opens. Card, PayPal, and crypto will all be supported. Licence keys are issued on purchase.</p>
+          </div>
+        </details>
+      </div>
+
+      <div style="padding-top:56px" class="cta">
+        <div class="cta__inner">
+          <span class="cta__eyebrow">— Didn't find it?</span>
+          <h2>Send us a note.</h2>
+          <p class="cta__desc">We answer every message within one working day. Real answers, no copy-paste.</p>
+        </div>
+        <div class="cta__actions">
+          <a class="btn btn--accent" href="contact.html">Contact us</a>
+          <a class="btn" href="pricing.html">See pricing (soon)</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/videos.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

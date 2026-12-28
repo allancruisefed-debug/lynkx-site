@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — lynkx</title>
+<meta name="description" content="Start a project, ask a question, or say hello.">
+<meta name="theme-color" content="#e8e0cc">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%2314100c' rx='6'/><text x='16' y='22' font-family='Arial Black,sans-serif' font-size='16' font-weight='900' fill='%23e8e0cc' text-anchor='middle'>L</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="contact">
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div></div>
+<div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+<div class="mobile-bar">
+  <button class="mobile-bar__btn" id="menuBtn" aria-label="Open menu">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    Menu
+  </button>
+  <a class="mobile-bar__cta" href="pricing.html">Pricing · soon</a>
+</div>
+
+<main class="main">
+
+  <section class="page page--tight">
+    <div class="shell">
+
+      <div class="hero__top" style="margin-bottom:22px">
+        <span class="eyebrow" style="margin-bottom:0">Contact</span>
+        <span class="mono">Replies within one working day</span>
+      </div>
+
+      <h1 class="display d-xl" style="margin-bottom:20px">
+        <span class="line"><span>Say <em>hello.</em></span></span>
+      </h1>
+
+      <p class="lede" style="margin-bottom:40px">
+        Whether you've got a fully scoped brief or a vague idea that needs some shape — send it over. A rough paragraph is genuinely enough to start a conversation.
+      </p>
+
+      <div class="contact-grid">
+        <div>
+          <form class="form"
+                action="https://api.formapi.xyz"
+                method="POST"
+                enctype="multipart/form-data">
+            <input type="hidden" name="formapi_email" value="lynkx@astermail.org">
+
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" placeholder="Who are we speaking with?" required>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="What's this about?">
+              </div>
+              <div class="field">
+                <label for="budget">Budget range</label>
+                <input type="text" id="budget" name="budget" placeholder="Optional">
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">Your message</label>
+              <textarea id="message" name="message" placeholder="A few sentences is plenty. You don't need to know the technical terms." required></textarea>
+            </div>
+            <div class="form__submit">
+              <button type="submit" class="btn btn--solid">Send message</button>
+              <span class="form__note">Replies within one working day</span>
+            </div>
+          </form>
+          <span class="form__powered">
+            Powered by <a href="https://formapi.xyz" target="_blank" rel="noopener" aria-label="formapi.xyz">formapi.xyz</a>
+          </span>
+        </div>
+
+        <aside>
+          <div class="notice" style="margin-top:0">
+            <strong>Email</strong><br>
+            <a href="mailto:lynkx@astermail.org">lynkx@astermail.org</a>
+          </div>
+          <div class="notice" style="margin-top:12px">
+            <strong>Studio</strong><br>
+            Lisbon · Portugal<br>
+            Working with clients worldwide
+          </div>
+          <div class="notice" style="margin-top:12px">
+            <strong>Elsewhere</strong><br>
+            Instagram · Are.na · LinkedIn
+          </div>
+        </aside>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/videos.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>
