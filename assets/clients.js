@@ -1,24 +1,11 @@
-/* ==========================================================================
-   LYN KX — CLIENTS & TESTIMONIALS
-   ---------------------------------------------------------------------------
-   Add entries here as clients come in. Each entry:
-
-   {
-     name:        "Client or company name",
-     role:        "Optional — e.g. 'Founder, Acme Co.'",
-     url:         "https://client-site.com",
-     screenshot:  "videos/client-acme.png",
-     testimonial: "What they said about working with you."
-   }
-   ========================================================================== */
-
-window.LYNKX_CLIENTS = [
-  // Example (uncomment when you have a real client):
-  // {
-  //   name: "Acme Co.",
-  //   role: "Founder",
-  //   url: "https://acme.example",
-  //   screenshot: "videos/client-acme.png",
-  //   testimonial: "lynkx shipped our site in a week and it still feels like ours."
-  // }
-];
+/* lynkx — clients manifest loader (reads from CMS-managed content/clients.json) */
+window.LYNKX_CLIENTS = [];
+fetch('/content/clients.json')
+  .then(function(r){ return r.json(); })
+  .then(function(d){
+    window.LYNKX_CLIENTS = d.items || [];
+    document.dispatchEvent(new Event('lyknx:clients-ready'));
+  })
+  .catch(function(){
+    document.dispatchEvent(new Event('lyknx:clients-ready'));
+  });
